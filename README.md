@@ -17,6 +17,8 @@ OS name: "mac os x", version: "26.6", arch: "x86_64", family: "mac"
 
 Бүтэн гаралт: [results/versions.txt](results/versions.txt). GitHub Actions нь `ubuntu-latest` дээр Temurin 17 ашигласан.
 
+> **Тэмдэглэл:** `results/versions.txt` болон `results/mvn-verify-start.txt` нь хамгаалалт идэвхжихээс өмнөх анхны starter commit-д (`chore: starter project with CI gates`) `main` руу шууд орсон бөгөөд PR-аар ороогүй. Force push хориглосон тул түүхийг өөрчлөөгүй. Хамгаалалт идэвхжсний дараах бүх `results/` файл (`direct-push-rejected.txt`, `mvn-verify-pr1.txt`, `pr2-1..3`) болон кодын өөрчлөлт бүр PR-аар орсон.
+
 ## Хэсэг 1 — Хамгаалагдсан main
 
 `main`-д `protect-main` ruleset идэвхтэй (Enforcement: Active, Bypass list хоосон):
